@@ -1,0 +1,3 @@
+
+rootProject.name = 'gradle-enterprise-app'
+include 'common-lib', 'user-service', 'order-service', 'api-gateway'
